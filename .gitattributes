@@ -1,0 +1,3 @@
+# Keep LF in the working tree (publish.sh must not get CRLF)
+* text=auto eol=lf
+*.png binary
